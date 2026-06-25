@@ -1,0 +1,13 @@
+ProductID,ProductName,Category,UnitPrice,MarginPct
+PRD-001,SaaS CRM Suite,Enterprise Software,1500,80
+PRD-002,ERP Core License,Enterprise Software,5000,75
+PRD-003,HRM Hub Pro,Enterprise Software,800,85
+PRD-004,Compute Engine (VM),Cloud Infrastructure,200,60
+PRD-005,Object Storage Cluster,Cloud Infrastructure,150,55
+PRD-006,Managed Kubernetes Service,Cloud Infrastructure,600,65
+PRD-007,Firewall Premium Support,Cyber Security,1200,70
+PRD-008,Endpoint Protection Agent,Cyber Security,50,90
+PRD-009,Zero-Trust Gateway License,Cyber Security,2500,80
+PRD-010,Predictive Insights Engine,AI & Analytics,3000,70
+PRD-011,Data Pipeline Orchestrator,AI & Analytics,1800,65
+PRD-012,NLP Text Analytics API,AI & Analytics,400,85
